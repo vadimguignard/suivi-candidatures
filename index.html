@@ -101,11 +101,7 @@
   /* ---------- donut ---------- */
   .donut-wrap{display:flex;align-items:center;gap:22px}
   .donut{width:150px;height:150px;border-radius:50%;flex:none;position:relative;
-<<<<<<< Updated upstream
-    background:conic-gradient(var(--green) 0 11.38%, var(--indigo) 11.38% 82.68%, var(--slate) 82.68% 100%);
-=======
-    background:conic-gradient(var(--green) 0 10.99%, var(--indigo) 10.99% 83.09%, var(--slate) 83.09% 100%);
->>>>>>> Stashed changes
+    background:conic-gradient(var(--green) 0 11.17%, var(--indigo) 11.17% 84.99%, var(--slate) 84.99% 100%);
     -webkit-mask:radial-gradient(farthest-side,transparent 62%,#000 63%);
             mask:radial-gradient(farthest-side,transparent 62%,#000 63%);
   }
@@ -186,7 +182,7 @@
     <div>
       <div class="eyebrow"><span class="dot"></span> Suivi de candidatures · V3</div>
       <h1>Tableau de bord de recherche de stage</h1>
-      <p class="sub">791 lignes suivies · 777 entreprises · Allemagne (web &amp; data)</p>
+      <p class="sub">913 lignes suivies · 899 entreprises · Allemagne (web &amp; data)</p>
     </div>
     <div class="header-right">
       <div class="date-chip">Données au <b>30/11/2026</b></div>
@@ -197,51 +193,51 @@
   <section class="kpis">
     <div class="kpi" style="--bar:var(--indigo)">
       <div class="label">Lignes suivies</div>
-      <div class="value">791</div>
-      <div class="hint"><b>777</b> entreprises distinctes</div>
+      <div class="value">913</div>
+      <div class="hint"><b>899</b> entreprises distinctes</div>
     </div>
     <div class="kpi" style="--bar:var(--violet)">
       <div class="label">Candidatures parties</div>
-      <div class="value">623</div>
+      <div class="value">635</div>
       <div class="hint"><b>610</b> e-mails · <b>63</b> dépôts formulaire · entreprises distinctes dédupliquées</div>
     </div>
     <div class="kpi" style="--bar:var(--blue)">
       <div class="label">Taux de retour</div>
-      <div class="value">26.5 %</div>
-      <div class="hint"><b>165</b> retours sur 623</div>
+      <div class="value">28.8 %</div>
+      <div class="hint"><b>183</b> retours sur 635</div>
     </div>
     <div class="kpi" style="--bar:var(--green)">
       <div class="label">File de travail</div>
-      <div class="value">166</div>
-      <div class="hint">dont <b>114</b> avec une adresse e-mail</div>
+      <div class="value">169</div>
+      <div class="hint">dont <b>150</b> avec une adresse e-mail</div>
     </div>
     <div class="kpi" style="--bar:var(--amber)">
       <div class="label">Sans e-mail</div>
       <div class="value">137</div>
-      <div class="hint">17.3 % → canal formulaire / portail</div>
+      <div class="hint">15.0 % → canal formulaire / portail</div>
     </div>
     <div class="kpi" style="--bar:var(--red)">
       <div class="label">À relancer</div>
-      <div class="value">63</div>
-      <div class="hint">dont <b>155</b> sans retour depuis 14 j</div>
+      <div class="value">81</div>
+      <div class="hint">dont <b>152</b> sans retour depuis 14 j</div>
     </div>
   </section>
 
-  <section class="stock-band" style="--stock-couleur:var(--red)" aria-label="Santé de la veille">
-    <div class="stock-titre">Réserve de candidatures <span class="stock-badge">ALERTE ROUGE</span></div>
+  <section class="stock-band" style="--stock-couleur:var(--green)" aria-label="Santé de la veille">
+    <div class="stock-titre">Réserve de candidatures <span class="stock-badge">VERT</span></div>
     <div class="stock-chiffres">
-      <div><b>57</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
-      <div><b>107</b> en réserve « À vérifier »</div>
-      <div><b>1.6 j</b> de couverture <span class="stock-seuil">à 35 envois/jour</span></div>
+      <div><b>168</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
+      <div><b>1</b> en réserve « À vérifier »</div>
+      <div><b>4.8 j</b> de couverture <span class="stock-seuil">à 35 envois/jour</span></div>
     </div>
-    <div class="stock-message">Plancher 50 respecté (57) — couverture 1.6 j &lt; 2.0 j. Prévoir 48 lignes pour atteindre la cible 105.</div>
+    <div class="stock-message">Stock 168 et couverture 4.8 j : objectif atteint (plancher 50, alerte 70, cible 105).</div>
   </section>
 
   <section class="grid">
     <div class="card">
       <div class="card-head">
         <h2>Entonnoir des statuts</h2>
-        <span class="pill">791 lignes</span>
+        <span class="pill">913 lignes</span>
       </div>
       <p class="note">Répartition brute du tableau de suivi (V3 fusionnée).</p>
       <div class="stack" id="statusStack"></div>
@@ -252,21 +248,21 @@
 
     <div class="card">
       <div class="card-head">
-        <h2>Ce que 623 candidatures ont donné</h2>
+        <h2>Ce que 635 candidatures ont donné</h2>
       </div>
       <p class="note">Retours = réponses + refus + redirections.</p>
       <div class="rows">
-        <div class="row" title="623 entreprises contactées"><span class="name">Contactées</span><span class="track"><span class="fill" style="--c:var(--violet);--w:100%"></span></span><span class="num">623</span></div>
-        <div class="row" title="165 retours = 26.5 %"><span class="name">Retours totaux</span><span class="track"><span class="fill" style="--c:var(--blue);--w:26.5%"></span></span><span class="num">165</span></div>
-        <div class="row" title="48 refus"><span class="name">Refus explicites</span><span class="track"><span class="fill" style="--c:var(--red);--w:7.7%"></span></span><span class="num">48</span></div>
-        <div class="row" title="23 redirections"><span class="name">Redirections</span><span class="track"><span class="fill" style="--c:var(--violet);--w:3.7%"></span></span><span class="num">23</span></div>
-        <div class="row" title="94 réponses"><span class="name">Réponses</span><span class="track"><span class="fill" style="--c:var(--green);--w:15.1%"></span></span><span class="num">94</span></div>
+        <div class="row" title="635 entreprises contactées"><span class="name">Contactées</span><span class="track"><span class="fill" style="--c:var(--violet);--w:100%"></span></span><span class="num">635</span></div>
+        <div class="row" title="183 retours = 28.8 %"><span class="name">Retours totaux</span><span class="track"><span class="fill" style="--c:var(--blue);--w:28.8%"></span></span><span class="num">183</span></div>
+        <div class="row" title="56 refus"><span class="name">Refus explicites</span><span class="track"><span class="fill" style="--c:var(--red);--w:8.8%"></span></span><span class="num">56</span></div>
+        <div class="row" title="26 redirections"><span class="name">Redirections</span><span class="track"><span class="fill" style="--c:var(--violet);--w:4.1%"></span></span><span class="num">26</span></div>
+        <div class="row" title="101 réponses"><span class="name">Réponses</span><span class="track"><span class="fill" style="--c:var(--green);--w:15.9%"></span></span><span class="num">101</span></div>
       </div>
       <div class="mini">
         <div class="m"><div class="v">63</div><div class="l">dépôts site carrière</div></div>
         <div class="m"><div class="v">610</div><div class="l">e-mails journalisés</div></div>
-        <div class="m"><div class="v">73.5 %</div><div class="l">sans aucun retour</div></div>
-        <div class="m"><div class="v">7.7 %</div><div class="l">refus explicites</div></div>
+        <div class="m"><div class="v">71.2 %</div><div class="l">sans aucun retour</div></div>
+        <div class="m"><div class="v">8.8 %</div><div class="l">refus explicites</div></div>
       </div>
     </div>
   </section>
@@ -283,19 +279,19 @@
 
     <div class="card">
       <div class="card-head"><h2>Qualité des adresses e-mail</h2></div>
-      <p class="note">654 lignes ont une adresse ; 137 n'en ont pas.</p>
+      <p class="note">776 lignes ont une adresse ; 137 n'en ont pas.</p>
       <div class="donut-wrap">
-        <div class="donut" role="img" aria-label="11.4 % nominatives, 71.3 % génériques, 17.3 % sans adresse"></div>
+        <div class="donut" role="img" aria-label="11.2 % nominatives, 73.8 % génériques, 15.0 % sans adresse"></div>
         <div class="donut-legend">
-          <div class="dl"><span class="sw" style="background:var(--green)"></span> Nominatives <b>90</b> <span style="color:var(--muted)">11.4 %</span></div>
-          <div class="dl"><span class="sw" style="background:var(--indigo)"></span> Génériques <b>564</b> <span style="color:var(--muted)">71.3 %</span></div>
-          <div class="dl"><span class="sw" style="background:var(--slate)"></span> Sans adresse <b>137</b> <span style="color:var(--muted)">17.3 %</span></div>
+          <div class="dl"><span class="sw" style="background:var(--green)"></span> Nominatives <b>102</b> <span style="color:var(--muted)">11.2 %</span></div>
+          <div class="dl"><span class="sw" style="background:var(--indigo)"></span> Génériques <b>674</b> <span style="color:var(--muted)">73.8 %</span></div>
+          <div class="dl"><span class="sw" style="background:var(--slate)"></span> Sans adresse <b>137</b> <span style="color:var(--muted)">15.0 %</span></div>
         </div>
       </div>
       <div class="mini">
-        <div class="m"><div class="v">644</div><div class="l">domaines distincts</div></div>
+        <div class="m"><div class="v">766</div><div class="l">domaines distincts</div></div>
         <div class="m"><div class="v">51</div><div class="l">adresses en échec</div></div>
-        <div class="m"><div class="v">7.8 %</div><div class="l">taux de bounce</div></div>
+        <div class="m"><div class="v">6.6 %</div><div class="l">taux de bounce</div></div>
         <div class="m"><div class="v">137</div><div class="l">à traiter en portail</div></div>
       </div>
     </div>
@@ -356,7 +352,7 @@
     <div class="card">
       <div class="card-head">
         <h2>Profils visés</h2>
-        <span class="pill">791 lignes</span>
+        <span class="pill">913 lignes</span>
       </div>
       <p class="note"> Colonne « Profil » de l'Excel.</p>
       <div class="rows" id="jobRows"></div>
@@ -367,22 +363,22 @@
   <section class="alerts">
     <div class="alert" style="--accent:var(--red)">
       <div class="a-t">Relances</div>
-      <div class="a-v">63</div>
-      <div class="a-d">à envoyer (délai 21 j), dont 155 sans retour depuis plus de 14 j. Dates de relance enregistrées : 12.</div>
+      <div class="a-v">81</div>
+      <div class="a-d">à envoyer (délai 21 j), dont 152 sans retour depuis plus de 14 j. Dates de relance enregistrées : 12.</div>
     </div>
     <div class="alert" style="--accent:var(--amber)">
       <div class="a-t">Formulaire</div>
-      <div class="a-v">160</div>
-      <div class="a-d">entreprises sans e-mail (137) ou ayant redirigé vers leur site carrière (23) : canal à suivre.</div>
+      <div class="a-v">163</div>
+      <div class="a-d">entreprises sans e-mail (137) ou ayant redirigé vers leur site carrière (26) : canal à suivre.</div>
     </div>
     <div class="alert" style="--accent:var(--violet)">
       <div class="a-t">Contacts</div>
-      <div class="a-v">86 %</div>
-      <div class="a-d">des adresses sont génériques (jobs@, careers@…), contre 90 contacts nominatifs à prioriser.</div>
+      <div class="a-v">87 %</div>
+      <div class="a-d">des adresses sont génériques (jobs@, careers@…), contre 102 contacts nominatifs à prioriser.</div>
     </div>
     <div class="alert" style="--accent:var(--blue)">
       <div class="a-t">Données</div>
-      <div class="a-v">403</div>
+      <div class="a-v">51</div>
       <div class="a-d">lignes de bounce pour 51 adresses réelles : doublons à dédupliquer.</div>
     </div>
   </section>
@@ -397,10 +393,10 @@
 </div>
 
 <script>
-  const statuses = [{"t": "Envoyé", "n": 393, "c": "var(--indigo)"}, {"t": "À vérifier", "n": 107, "c": "var(--amber)"}, {"t": "Réponse", "n": 94, "c": "var(--blue)"}, {"t": "À préparer", "n": 55, "c": "var(--slate)"}, {"t": "Abandon", "n": 55, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "Refus", "n": 48, "c": "var(--red)"}, {"t": "Redirection", "n": 23, "c": "var(--violet)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "Piste demandée", "n": 2, "c": "var(--cyan)"}, {"t": "Prêt", "n": 2, "c": "var(--green)"}];
-  const channels = [{"t": "Autre", "n": 400, "s": 209, "r": 61, "p": 29.1866028708134}, {"t": "Site carrière entreprise", "n": 182, "s": 100, "r": 47, "p": 47.0}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 33, "r": 23, "p": 69.6969696969697}, {"t": "Agrégateurs / job boards", "n": 53, "s": 22, "r": 11, "p": 50.0}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 14, "r": 13, "p": 92.85714285714286}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
-  const cities = [{"t": "Berlin", "n": 157, "s": 83, "r": 20, "p": 24.096385542168676}, {"t": "Munich", "n": 99, "s": 46, "r": 11, "p": 23.91304347826087}, {"t": "Cologne", "n": 43, "s": 20, "r": 16, "p": 80.0}, {"t": "Hamburg", "n": 40, "s": 21, "r": 12, "p": 57.142857142857146}, {"t": "Karlsruhe", "n": 27, "s": 12, "r": 8, "p": 66.66666666666667}, {"t": "(vide)", "n": 25, "s": 11, "r": 8, "p": 72.72727272727273}, {"t": "Dresden", "n": 23, "s": 14, "r": 9, "p": 64.28571428571429}, {"t": "Stuttgart", "n": 22, "s": 11, "r": 6, "p": 54.54545454545455}, {"t": "Frankfurt", "n": 21, "s": 9, "r": 8, "p": 88.88888888888889}];
-  const jobs = [{"t": "Profil web", "n": 417}, {"t": "Profil data", "n": 264}, {"t": "Mixte / vide", "n": 110}];
+  const statuses = [{"t": "Envoyé", "n": 396, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "À préparer", "n": 112, "c": "var(--slate)"}, {"t": "Réponse", "n": 101, "c": "var(--blue)"}, {"t": "Refus", "n": 56, "c": "var(--red)"}, {"t": "Prêt", "n": 56, "c": "var(--green)"}, {"t": "Redirection", "n": 26, "c": "var(--violet)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "À vérifier", "n": 1, "c": "var(--amber)"}];
+  const channels = [{"t": "Autre", "n": 476, "s": 217, "r": 73, "p": 33.64055299539171}, {"t": "Site carrière entreprise", "n": 182, "s": 97, "r": 50, "p": 51.54639175257732}, {"t": "Agrégateurs / job boards", "n": 99, "s": 20, "r": 13, "p": 65.0}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 34, "r": 23, "p": 67.6470588235294}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 13, "r": 14, "p": 107.6923076923077}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
+  const cities = [{"t": "Berlin", "n": 176, "s": 83, "r": 22, "p": 26.50602409638554}, {"t": "Munich", "n": 109, "s": 49, "r": 13, "p": 26.53061224489796}, {"t": "Hamburg", "n": 51, "s": 21, "r": 13, "p": 61.904761904761905}, {"t": "Cologne", "n": 49, "s": 20, "r": 16, "p": 80.0}, {"t": "(vide)", "n": 38, "s": 11, "r": 8, "p": 72.72727272727273}, {"t": "Stuttgart", "n": 27, "s": 11, "r": 7, "p": 63.63636363636363}, {"t": "Karlsruhe", "n": 27, "s": 12, "r": 9, "p": 75.0}, {"t": "Dresden", "n": 24, "s": 14, "r": 9, "p": 64.28571428571429}, {"t": "Frankfurt", "n": 22, "s": 9, "r": 8, "p": 88.88888888888889}];
+  const jobs = [{"t": "Profil web", "n": 499}, {"t": "Profil data", "n": 281}, {"t": "Mixte / vide", "n": 133}];
   const days = [{"d": "31/08", "mail": 5, "form": 0, "lien": 0, "n": 5, "w": "31/08"}, {"d": "01/09", "mail": 2, "form": 0, "lien": 0, "n": 2, "w": "31/08"}, {"d": "14/09", "mail": 0, "form": 5, "lien": 0, "n": 5, "w": "14/09"}, {"d": "05/10", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "05/10"}, {"d": "10/10", "mail": 13, "form": 0, "lien": 0, "n": 13, "w": "05/10"}, {"d": "03/11", "mail": 0, "form": 1, "lien": 0, "n": 1, "w": "02/11"}, {"d": "11/11", "mail": 50, "form": 0, "lien": 0, "n": 50, "w": "09/11"}, {"d": "12/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "09/11"}, {"d": "14/11", "mail": 45, "form": 3, "lien": 0, "n": 48, "w": "09/11"}, {"d": "15/11", "mail": 33, "form": 4, "lien": 1, "n": 38, "w": "09/11"}, {"d": "16/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "17/11", "mail": 22, "form": 26, "lien": 4, "n": 52, "w": "16/11"}, {"d": "18/11", "mail": 54, "form": 21, "lien": 0, "n": 75, "w": "16/11"}, {"d": "19/11", "mail": 20, "form": 2, "lien": 1, "n": 23, "w": "16/11"}, {"d": "20/11", "mail": 0, "form": 0, "lien": 7, "n": 7, "w": "16/11"}, {"d": "21/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "22/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "16/11"}, {"d": "23/11", "mail": 21, "form": 0, "lien": 0, "n": 21, "w": "23/11"}, {"d": "24/11", "mail": 23, "form": 0, "lien": 0, "n": 23, "w": "23/11"}, {"d": "25/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "23/11"}, {"d": "26/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "23/11"}, {"d": "27/11", "mail": 29, "form": 0, "lien": 0, "n": 29, "w": "23/11"}, {"d": "29/11", "mail": 22, "form": 0, "lien": 0, "n": 22, "w": "23/11"}, {"d": "30/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "30/11"}];
 
   const $ = (id) => document.getElementById(id);
