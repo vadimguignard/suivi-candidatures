@@ -101,7 +101,7 @@
   /* ---------- donut ---------- */
   .donut-wrap{display:flex;align-items:center;gap:22px}
   .donut{width:150px;height:150px;border-radius:50%;flex:none;position:relative;
-    background:conic-gradient(var(--green) 0 11.27%, var(--indigo) 11.27% 86.80%, var(--slate) 86.80% 100%);
+    background:conic-gradient(var(--green) 0 11.26%, var(--indigo) 11.26% 86.81%, var(--slate) 86.81% 100%);
     -webkit-mask:radial-gradient(farthest-side,transparent 62%,#000 63%);
             mask:radial-gradient(farthest-side,transparent 62%,#000 63%);
   }
@@ -182,7 +182,7 @@
     <div>
       <div class="eyebrow"><span class="dot"></span> Suivi de candidatures · V3</div>
       <h1>Tableau de bord de recherche de stage</h1>
-      <p class="sub">1038 lignes suivies · 1024 entreprises · Allemagne (web &amp; data)</p>
+      <p class="sub">1039 lignes suivies · 1025 entreprises · Allemagne (web &amp; data)</p>
     </div>
     <div class="header-right">
       <div class="date-chip">Données au <b>06/12/2026</b></div>
@@ -193,8 +193,8 @@
   <section class="kpis">
     <div class="kpi" style="--bar:var(--indigo)">
       <div class="label">Lignes suivies</div>
-      <div class="value">1038</div>
-      <div class="hint"><b>1024</b> entreprises distinctes</div>
+      <div class="value">1039</div>
+      <div class="hint"><b>1025</b> entreprises distinctes</div>
     </div>
     <div class="kpi" style="--bar:var(--violet)">
       <div class="label">Candidatures parties</div>
@@ -208,8 +208,8 @@
     </div>
     <div class="kpi" style="--bar:var(--green)">
       <div class="label">File de travail</div>
-      <div class="value">157</div>
-      <div class="hint">dont <b>138</b> avec une adresse e-mail</div>
+      <div class="value">158</div>
+      <div class="hint">dont <b>139</b> avec une adresse e-mail</div>
     </div>
     <div class="kpi" style="--bar:var(--amber)">
       <div class="label">Sans e-mail</div>
@@ -226,18 +226,18 @@
   <section class="stock-band" style="--stock-couleur:var(--green)" aria-label="Santé de la veille">
     <div class="stock-titre">Réserve de candidatures <span class="stock-badge">VERT</span></div>
     <div class="stock-chiffres">
-      <div><b>149</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
+      <div><b>150</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
       <div><b>8</b> en réserve « À vérifier »</div>
       <div><b>4.3 j</b> de couverture <span class="stock-seuil">à 35 envois/jour</span></div>
     </div>
-    <div class="stock-message">Stock 149 et couverture 4.3 j : objectif atteint (plancher 50, alerte 70, cible 105).</div>
+    <div class="stock-message">Stock 150 et couverture 4.3 j : objectif atteint (plancher 50, alerte 70, cible 105).</div>
   </section>
 
   <section class="grid">
     <div class="card">
       <div class="card-head">
         <h2>Entonnoir des statuts</h2>
-        <span class="pill">1038 lignes</span>
+        <span class="pill">1039 lignes</span>
       </div>
       <p class="note">Répartition brute du tableau de suivi (V3 fusionnée).</p>
       <div class="stack" id="statusStack"></div>
@@ -279,17 +279,17 @@
 
     <div class="card">
       <div class="card-head"><h2>Qualité des adresses e-mail</h2></div>
-      <p class="note">901 lignes ont une adresse ; 137 n'en ont pas.</p>
+      <p class="note">902 lignes ont une adresse ; 137 n'en ont pas.</p>
       <div class="donut-wrap">
-        <div class="donut" role="img" aria-label="11.3 % nominatives, 75.5 % génériques, 13.2 % sans adresse"></div>
+        <div class="donut" role="img" aria-label="11.3 % nominatives, 75.6 % génériques, 13.2 % sans adresse"></div>
         <div class="donut-legend">
           <div class="dl"><span class="sw" style="background:var(--green)"></span> Nominatives <b>117</b> <span style="color:var(--muted)">11.3 %</span></div>
-          <div class="dl"><span class="sw" style="background:var(--indigo)"></span> Génériques <b>784</b> <span style="color:var(--muted)">75.5 %</span></div>
+          <div class="dl"><span class="sw" style="background:var(--indigo)"></span> Génériques <b>785</b> <span style="color:var(--muted)">75.6 %</span></div>
           <div class="dl"><span class="sw" style="background:var(--slate)"></span> Sans adresse <b>137</b> <span style="color:var(--muted)">13.2 %</span></div>
         </div>
       </div>
       <div class="mini">
-        <div class="m"><div class="v">891</div><div class="l">domaines distincts</div></div>
+        <div class="m"><div class="v">892</div><div class="l">domaines distincts</div></div>
         <div class="m"><div class="v">53</div><div class="l">adresses en échec</div></div>
         <div class="m"><div class="v">5.9 %</div><div class="l">taux de bounce</div></div>
         <div class="m"><div class="v">137</div><div class="l">à traiter en portail</div></div>
@@ -352,7 +352,7 @@
     <div class="card">
       <div class="card-head">
         <h2>Profils visés</h2>
-        <span class="pill">1038 lignes</span>
+        <span class="pill">1039 lignes</span>
       </div>
       <p class="note"> Colonne « Profil » de l'Excel.</p>
       <div class="rows" id="jobRows"></div>
@@ -393,10 +393,10 @@
 </div>
 
 <script>
-  const statuses = [{"t": "Envoyé", "n": 503, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "À préparer", "n": 147, "c": "var(--slate)"}, {"t": "Réponse", "n": 119, "c": "var(--blue)"}, {"t": "Refus", "n": 63, "c": "var(--red)"}, {"t": "Redirection", "n": 31, "c": "var(--violet)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "À vérifier", "n": 8, "c": "var(--amber)"}, {"t": "Prêt", "n": 2, "c": "var(--green)"}];
-  const channels = [{"t": "Autre", "n": 601, "s": 284, "r": 96, "p": 33.80281690140845}, {"t": "Site carrière entreprise", "n": 182, "s": 97, "r": 50, "p": 51.54639175257732}, {"t": "Agrégateurs / job boards", "n": 99, "s": 60, "r": 20, "p": 33.333333333333336}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 34, "r": 23, "p": 67.6470588235294}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 13, "r": 14, "p": 107.6923076923077}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
-  const cities = [{"t": "Berlin", "n": 182, "s": 100, "r": 26, "p": 26.0}, {"t": "Munich", "n": 116, "s": 55, "r": 17, "p": 30.90909090909091}, {"t": "(vide)", "n": 62, "s": 22, "r": 10, "p": 45.45454545454545}, {"t": "Hamburg", "n": 57, "s": 32, "r": 13, "p": 40.625}, {"t": "Cologne", "n": 53, "s": 25, "r": 17, "p": 68.0}, {"t": "Stuttgart", "n": 30, "s": 15, "r": 7, "p": 46.666666666666664}, {"t": "Karlsruhe", "n": 30, "s": 14, "r": 9, "p": 64.28571428571429}, {"t": "Dresden", "n": 25, "s": 14, "r": 10, "p": 71.42857142857143}, {"t": "Frankfurt", "n": 23, "s": 10, "r": 8, "p": 80.0}];
-  const jobs = [{"t": "Profil web", "n": 510}, {"t": "Profil data", "n": 283}, {"t": "Mixte / vide", "n": 245}];
+  const statuses = [{"t": "Envoyé", "n": 503, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "À préparer", "n": 148, "c": "var(--slate)"}, {"t": "Réponse", "n": 119, "c": "var(--blue)"}, {"t": "Refus", "n": 63, "c": "var(--red)"}, {"t": "Redirection", "n": 31, "c": "var(--violet)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "À vérifier", "n": 8, "c": "var(--amber)"}, {"t": "Prêt", "n": 2, "c": "var(--green)"}];
+  const channels = [{"t": "Autre", "n": 602, "s": 284, "r": 96, "p": 33.80281690140845}, {"t": "Site carrière entreprise", "n": 182, "s": 97, "r": 50, "p": 51.54639175257732}, {"t": "Agrégateurs / job boards", "n": 99, "s": 60, "r": 20, "p": 33.333333333333336}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 34, "r": 23, "p": 67.6470588235294}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 13, "r": 14, "p": 107.6923076923077}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
+  const cities = [{"t": "Berlin", "n": 183, "s": 100, "r": 26, "p": 26.0}, {"t": "Munich", "n": 116, "s": 55, "r": 17, "p": 30.90909090909091}, {"t": "(vide)", "n": 62, "s": 22, "r": 10, "p": 45.45454545454545}, {"t": "Hamburg", "n": 57, "s": 32, "r": 13, "p": 40.625}, {"t": "Cologne", "n": 53, "s": 25, "r": 17, "p": 68.0}, {"t": "Stuttgart", "n": 30, "s": 15, "r": 7, "p": 46.666666666666664}, {"t": "Karlsruhe", "n": 30, "s": 14, "r": 9, "p": 64.28571428571429}, {"t": "Dresden", "n": 25, "s": 14, "r": 10, "p": 71.42857142857143}, {"t": "Frankfurt", "n": 23, "s": 10, "r": 8, "p": 80.0}];
+  const jobs = [{"t": "Profil web", "n": 511}, {"t": "Profil data", "n": 283}, {"t": "Mixte / vide", "n": 245}];
   const days = [{"d": "31/08", "mail": 5, "form": 0, "lien": 0, "n": 5, "w": "31/08"}, {"d": "01/09", "mail": 2, "form": 0, "lien": 0, "n": 2, "w": "31/08"}, {"d": "14/09", "mail": 0, "form": 5, "lien": 0, "n": 5, "w": "14/09"}, {"d": "05/10", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "05/10"}, {"d": "10/10", "mail": 13, "form": 0, "lien": 0, "n": 13, "w": "05/10"}, {"d": "03/11", "mail": 0, "form": 1, "lien": 0, "n": 1, "w": "02/11"}, {"d": "11/11", "mail": 50, "form": 0, "lien": 0, "n": 50, "w": "09/11"}, {"d": "12/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "09/11"}, {"d": "14/11", "mail": 45, "form": 3, "lien": 0, "n": 48, "w": "09/11"}, {"d": "15/11", "mail": 33, "form": 4, "lien": 1, "n": 38, "w": "09/11"}, {"d": "16/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "17/11", "mail": 22, "form": 26, "lien": 4, "n": 52, "w": "16/11"}, {"d": "18/11", "mail": 54, "form": 21, "lien": 0, "n": 75, "w": "16/11"}, {"d": "19/11", "mail": 20, "form": 2, "lien": 1, "n": 23, "w": "16/11"}, {"d": "20/11", "mail": 0, "form": 0, "lien": 7, "n": 7, "w": "16/11"}, {"d": "21/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "22/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "16/11"}, {"d": "23/11", "mail": 21, "form": 0, "lien": 0, "n": 21, "w": "23/11"}, {"d": "24/11", "mail": 23, "form": 0, "lien": 0, "n": 23, "w": "23/11"}, {"d": "25/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "23/11"}, {"d": "26/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "23/11"}, {"d": "27/11", "mail": 29, "form": 0, "lien": 0, "n": 29, "w": "23/11"}, {"d": "29/11", "mail": 22, "form": 0, "lien": 0, "n": 22, "w": "23/11"}, {"d": "30/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "30/11"}, {"d": "03/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "04/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "05/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "06/12", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "30/11"}];
 
   const $ = (id) => document.getElementById(id);
