@@ -218,7 +218,7 @@
     </div>
     <div class="kpi" style="--bar:var(--red)">
       <div class="label">À relancer</div>
-      <div class="value">125</div>
+      <div class="value">147</div>
       <div class="hint">dont <b>285</b> sans retour depuis 14 j</div>
     </div>
   </section>
@@ -226,11 +226,11 @@
   <section class="stock-band" style="--stock-couleur:var(--green)" aria-label="Santé de la veille">
     <div class="stock-titre">Réserve de candidatures <span class="stock-badge">VERT</span></div>
     <div class="stock-chiffres">
-      <div><b>150</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
-      <div><b>8</b> en réserve « À vérifier »</div>
-      <div><b>4.3 j</b> de couverture <span class="stock-seuil">à 35 envois/jour</span></div>
+      <div><b>128</b> prêtes à envoyer <span class="stock-seuil">(plancher 50 · alerte 70 · cible 105)</span></div>
+      <div><b>30</b> en réserve « À vérifier »</div>
+      <div><b>3.7 j</b> de couverture <span class="stock-seuil">à 35 envois/jour</span></div>
     </div>
-    <div class="stock-message">Stock 150 et couverture 4.3 j : objectif atteint (plancher 50, alerte 70, cible 105).</div>
+    <div class="stock-message">Stock 128 et couverture 3.7 j : objectif atteint (plancher 50, alerte 70, cible 105).</div>
   </section>
 
   <section class="grid">
@@ -363,7 +363,7 @@
   <section class="alerts">
     <div class="alert" style="--accent:var(--red)">
       <div class="a-t">Relances</div>
-      <div class="a-v">125</div>
+      <div class="a-v">147</div>
       <div class="a-d">à envoyer (délai 21 j), dont 285 sans retour depuis plus de 14 j. Dates de relance enregistrées : 12.</div>
     </div>
     <div class="alert" style="--accent:var(--amber)">
@@ -393,7 +393,7 @@
 </div>
 
 <script>
-  const statuses = [{"t": "Envoyé", "n": 503, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "À préparer", "n": 148, "c": "var(--slate)"}, {"t": "Réponse", "n": 119, "c": "var(--blue)"}, {"t": "Refus", "n": 63, "c": "var(--red)"}, {"t": "Redirection", "n": 31, "c": "var(--violet)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "À vérifier", "n": 8, "c": "var(--amber)"}, {"t": "Prêt", "n": 2, "c": "var(--green)"}];
+  const statuses = [{"t": "Envoyé", "n": 503, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "À préparer", "n": 128, "c": "var(--slate)"}, {"t": "Réponse", "n": 119, "c": "var(--blue)"}, {"t": "Refus", "n": 63, "c": "var(--red)"}, {"t": "Redirection", "n": 31, "c": "var(--violet)"}, {"t": "À vérifier", "n": 30, "c": "var(--amber)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}];
   const channels = [{"t": "Autre", "n": 602, "s": 284, "r": 96, "p": 33.80281690140845}, {"t": "Site carrière entreprise", "n": 182, "s": 97, "r": 50, "p": 51.54639175257732}, {"t": "Agrégateurs / job boards", "n": 99, "s": 60, "r": 20, "p": 33.333333333333336}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 34, "r": 23, "p": 67.6470588235294}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 13, "r": 14, "p": 107.6923076923077}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
   const cities = [{"t": "Berlin", "n": 183, "s": 100, "r": 26, "p": 26.0}, {"t": "Munich", "n": 116, "s": 55, "r": 17, "p": 30.90909090909091}, {"t": "(vide)", "n": 62, "s": 22, "r": 10, "p": 45.45454545454545}, {"t": "Hamburg", "n": 57, "s": 32, "r": 13, "p": 40.625}, {"t": "Cologne", "n": 53, "s": 25, "r": 17, "p": 68.0}, {"t": "Stuttgart", "n": 30, "s": 15, "r": 7, "p": 46.666666666666664}, {"t": "Karlsruhe", "n": 30, "s": 14, "r": 9, "p": 64.28571428571429}, {"t": "Dresden", "n": 25, "s": 14, "r": 10, "p": 71.42857142857143}, {"t": "Frankfurt", "n": 23, "s": 10, "r": 8, "p": 80.0}];
   const jobs = [{"t": "Profil web", "n": 511}, {"t": "Profil data", "n": 283}, {"t": "Mixte / vide", "n": 245}];
