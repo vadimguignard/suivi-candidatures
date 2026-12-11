@@ -199,7 +199,7 @@
     <div class="kpi" style="--bar:var(--violet)">
       <div class="label">Candidatures parties</div>
       <div class="value">891</div>
-      <div class="hint"><b>875</b> e-mails · <b>63</b> dépôts formulaire · entreprises distinctes dédupliquées</div>
+      <div class="hint"><b>889</b> e-mails · <b>63</b> dépôts formulaire · entreprises distinctes dédupliquées</div>
     </div>
     <div class="kpi" style="--bar:var(--blue)">
       <div class="label">Taux de retour</div>
@@ -218,8 +218,8 @@
     </div>
     <div class="kpi" style="--bar:var(--red)">
       <div class="label">À relancer</div>
-      <div class="value">223</div>
-      <div class="hint">dont <b>337</b> sans retour depuis 14 j</div>
+      <div class="value">209</div>
+      <div class="hint">dont <b>323</b> sans retour depuis 14 j</div>
     </div>
   </section>
 
@@ -260,7 +260,7 @@
       </div>
       <div class="mini">
         <div class="m"><div class="v">63</div><div class="l">dépôts site carrière</div></div>
-        <div class="m"><div class="v">875</div><div class="l">e-mails journalisés</div></div>
+        <div class="m"><div class="v">889</div><div class="l">e-mails journalisés</div></div>
         <div class="m"><div class="v">71.2 %</div><div class="l">sans aucun retour</div></div>
         <div class="m"><div class="v">8.3 %</div><div class="l">refus explicites</div></div>
       </div>
@@ -290,8 +290,8 @@
       </div>
       <div class="mini">
         <div class="m"><div class="v">892</div><div class="l">domaines distincts</div></div>
-        <div class="m"><div class="v">58</div><div class="l">adresses en échec</div></div>
-        <div class="m"><div class="v">6.4 %</div><div class="l">taux de bounce</div></div>
+        <div class="m"><div class="v">61</div><div class="l">adresses en échec</div></div>
+        <div class="m"><div class="v">6.8 %</div><div class="l">taux de bounce</div></div>
         <div class="m"><div class="v">137</div><div class="l">à traiter en portail</div></div>
       </div>
     </div>
@@ -301,7 +301,7 @@
     <div class="card-head">
       <h2>Rythme d'envoi</h2>
       <div class="head-actions">
-        <span class="pill" id="fenetre">265 contacts du 03/12 au 10/12 · 28 %</span>
+        <span class="pill" id="fenetre">279 contacts du 03/12 au 10/12 · 29 %</span>
         <select class="semaine" id="semaine" aria-label="Choisir une semaine"></select>
       </div>
     </div>
@@ -363,8 +363,8 @@
   <section class="alerts">
     <div class="alert" style="--accent:var(--red)">
       <div class="a-t">Relances</div>
-      <div class="a-v">223</div>
-      <div class="a-d">à envoyer (délai 21 j), dont 337 sans retour depuis plus de 14 j. Dates de relance enregistrées : 12.</div>
+      <div class="a-v">209</div>
+      <div class="a-d">à envoyer (délai 21 j), dont 323 sans retour depuis plus de 14 j. Dates de relance enregistrées : 26.</div>
     </div>
     <div class="alert" style="--accent:var(--amber)">
       <div class="a-t">Formulaire</div>
@@ -378,8 +378,8 @@
     </div>
     <div class="alert" style="--accent:var(--blue)">
       <div class="a-t">Données</div>
-      <div class="a-v">87</div>
-      <div class="a-d">lignes de bounce pour 58 adresses réelles : doublons à dédupliquer.</div>
+      <div class="a-v">90</div>
+      <div class="a-d">lignes de bounce pour 61 adresses réelles : doublons à dédupliquer.</div>
     </div>
   </section>
 
@@ -393,11 +393,11 @@
 </div>
 
 <script>
-  const statuses = [{"t": "Envoyé", "n": 580, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "Réponse", "n": 143, "c": "var(--blue)"}, {"t": "Refus", "n": 74, "c": "var(--red)"}, {"t": "Redirection", "n": 40, "c": "var(--violet)"}, {"t": "À vérifier", "n": 35, "c": "var(--amber)"}, {"t": "Relancé 1", "n": 12, "c": "var(--amber)"}, {"t": "À préparer", "n": 2, "c": "var(--slate)"}];
-  const channels = [{"t": "Autre", "n": 602, "s": 368, "r": 133, "p": 36.141304347826086}, {"t": "Site carrière entreprise", "n": 182, "s": 95, "r": 52, "p": 54.73684210526316}, {"t": "Agrégateurs / job boards", "n": 99, "s": 58, "r": 22, "p": 37.93103448275862}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 32, "r": 25, "p": 78.125}, {"t": "LinkedIn", "n": 30, "s": 9, "r": 5, "p": 55.55555555555556}, {"t": "Hunter.io", "n": 28, "s": 12, "r": 15, "p": 125.0}, {"t": "Portails universitaires", "n": 12, "s": 6, "r": 5, "p": 83.33333333333333}];
-  const cities = [{"t": "Berlin", "n": 183, "s": 103, "r": 29, "p": 28.155339805825243}, {"t": "Munich", "n": 116, "s": 59, "r": 20, "p": 33.898305084745765}, {"t": "(vide)", "n": 62, "s": 42, "r": 14, "p": 33.333333333333336}, {"t": "Hamburg", "n": 57, "s": 32, "r": 19, "p": 59.375}, {"t": "Cologne", "n": 53, "s": 26, "r": 20, "p": 76.92307692307692}, {"t": "Stuttgart", "n": 30, "s": 18, "r": 7, "p": 38.888888888888886}, {"t": "Karlsruhe", "n": 30, "s": 15, "r": 10, "p": 66.66666666666667}, {"t": "Dresden", "n": 25, "s": 15, "r": 10, "p": 66.66666666666667}, {"t": "Frankfurt", "n": 23, "s": 11, "r": 8, "p": 72.72727272727273}];
+  const statuses = [{"t": "Envoyé", "n": 566, "c": "var(--indigo)"}, {"t": "Abandon", "n": 153, "c": "color-mix(in srgb,var(--muted) 45%,transparent)"}, {"t": "Réponse", "n": 143, "c": "var(--blue)"}, {"t": "Refus", "n": 74, "c": "var(--red)"}, {"t": "Redirection", "n": 40, "c": "var(--violet)"}, {"t": "À vérifier", "n": 35, "c": "var(--amber)"}, {"t": "Relancé 1", "n": 26, "c": "var(--amber)"}, {"t": "À préparer", "n": 2, "c": "var(--slate)"}];
+  const channels = [{"t": "Autre", "n": 602, "s": 363, "r": 133, "p": 36.63911845730028}, {"t": "Site carrière entreprise", "n": 182, "s": 89, "r": 52, "p": 58.42696629213483}, {"t": "Agrégateurs / job boards", "n": 99, "s": 57, "r": 22, "p": 38.59649122807018}, {"t": "Recherche web (adresse officielle)", "n": 86, "s": 32, "r": 25, "p": 78.125}, {"t": "LinkedIn", "n": 30, "s": 8, "r": 5, "p": 62.5}, {"t": "Hunter.io", "n": 28, "s": 12, "r": 15, "p": 125.0}, {"t": "Portails universitaires", "n": 12, "s": 5, "r": 5, "p": 100.0}];
+  const cities = [{"t": "Berlin", "n": 183, "s": 102, "r": 29, "p": 28.431372549019606}, {"t": "Munich", "n": 116, "s": 57, "r": 20, "p": 35.08771929824562}, {"t": "(vide)", "n": 62, "s": 41, "r": 14, "p": 34.146341463414636}, {"t": "Hamburg", "n": 57, "s": 32, "r": 19, "p": 59.375}, {"t": "Cologne", "n": 53, "s": 25, "r": 20, "p": 80.0}, {"t": "Stuttgart", "n": 30, "s": 17, "r": 7, "p": 41.1764705882353}, {"t": "Karlsruhe", "n": 30, "s": 13, "r": 10, "p": 76.92307692307692}, {"t": "Dresden", "n": 25, "s": 14, "r": 10, "p": 71.42857142857143}, {"t": "Frankfurt", "n": 23, "s": 11, "r": 8, "p": 72.72727272727273}];
   const jobs = [{"t": "Profil web", "n": 511}, {"t": "Profil data", "n": 283}, {"t": "Mixte / vide", "n": 245}];
-  const days = [{"d": "31/08", "mail": 5, "form": 0, "lien": 0, "n": 5, "w": "31/08"}, {"d": "01/09", "mail": 2, "form": 0, "lien": 0, "n": 2, "w": "31/08"}, {"d": "14/09", "mail": 0, "form": 5, "lien": 0, "n": 5, "w": "14/09"}, {"d": "05/10", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "05/10"}, {"d": "10/10", "mail": 13, "form": 0, "lien": 0, "n": 13, "w": "05/10"}, {"d": "03/11", "mail": 0, "form": 1, "lien": 0, "n": 1, "w": "02/11"}, {"d": "11/11", "mail": 50, "form": 0, "lien": 0, "n": 50, "w": "09/11"}, {"d": "12/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "09/11"}, {"d": "14/11", "mail": 45, "form": 3, "lien": 0, "n": 48, "w": "09/11"}, {"d": "15/11", "mail": 33, "form": 4, "lien": 1, "n": 38, "w": "09/11"}, {"d": "16/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "17/11", "mail": 22, "form": 26, "lien": 4, "n": 52, "w": "16/11"}, {"d": "18/11", "mail": 54, "form": 21, "lien": 0, "n": 75, "w": "16/11"}, {"d": "19/11", "mail": 20, "form": 2, "lien": 1, "n": 23, "w": "16/11"}, {"d": "20/11", "mail": 0, "form": 0, "lien": 7, "n": 7, "w": "16/11"}, {"d": "21/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "22/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "16/11"}, {"d": "23/11", "mail": 21, "form": 0, "lien": 0, "n": 21, "w": "23/11"}, {"d": "24/11", "mail": 23, "form": 0, "lien": 0, "n": 23, "w": "23/11"}, {"d": "25/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "23/11"}, {"d": "26/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "23/11"}, {"d": "27/11", "mail": 29, "form": 0, "lien": 0, "n": 29, "w": "23/11"}, {"d": "29/11", "mail": 22, "form": 0, "lien": 0, "n": 22, "w": "23/11"}, {"d": "30/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "30/11"}, {"d": "03/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "04/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "05/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "06/12", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "30/11"}, {"d": "07/12", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "07/12"}, {"d": "08/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "07/12"}, {"d": "09/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "07/12"}, {"d": "10/12", "mail": 20, "form": 0, "lien": 0, "n": 20, "w": "07/12"}];
+  const days = [{"d": "31/08", "mail": 5, "form": 0, "lien": 0, "n": 5, "w": "31/08"}, {"d": "01/09", "mail": 2, "form": 0, "lien": 0, "n": 2, "w": "31/08"}, {"d": "14/09", "mail": 0, "form": 5, "lien": 0, "n": 5, "w": "14/09"}, {"d": "05/10", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "05/10"}, {"d": "10/10", "mail": 13, "form": 0, "lien": 0, "n": 13, "w": "05/10"}, {"d": "03/11", "mail": 0, "form": 1, "lien": 0, "n": 1, "w": "02/11"}, {"d": "11/11", "mail": 50, "form": 0, "lien": 0, "n": 50, "w": "09/11"}, {"d": "12/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "09/11"}, {"d": "14/11", "mail": 45, "form": 3, "lien": 0, "n": 48, "w": "09/11"}, {"d": "15/11", "mail": 33, "form": 4, "lien": 1, "n": 38, "w": "09/11"}, {"d": "16/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "17/11", "mail": 22, "form": 26, "lien": 4, "n": 52, "w": "16/11"}, {"d": "18/11", "mail": 54, "form": 21, "lien": 0, "n": 75, "w": "16/11"}, {"d": "19/11", "mail": 20, "form": 2, "lien": 1, "n": 23, "w": "16/11"}, {"d": "20/11", "mail": 0, "form": 0, "lien": 7, "n": 7, "w": "16/11"}, {"d": "21/11", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "16/11"}, {"d": "22/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "16/11"}, {"d": "23/11", "mail": 21, "form": 0, "lien": 0, "n": 21, "w": "23/11"}, {"d": "24/11", "mail": 23, "form": 0, "lien": 0, "n": 23, "w": "23/11"}, {"d": "25/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "23/11"}, {"d": "26/11", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "23/11"}, {"d": "27/11", "mail": 29, "form": 0, "lien": 0, "n": 29, "w": "23/11"}, {"d": "29/11", "mail": 22, "form": 0, "lien": 0, "n": 22, "w": "23/11"}, {"d": "30/11", "mail": 30, "form": 0, "lien": 0, "n": 30, "w": "30/11"}, {"d": "03/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "04/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "05/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "30/11"}, {"d": "06/12", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "30/11"}, {"d": "07/12", "mail": 36, "form": 0, "lien": 0, "n": 36, "w": "07/12"}, {"d": "08/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "07/12"}, {"d": "09/12", "mail": 35, "form": 0, "lien": 0, "n": 35, "w": "07/12"}, {"d": "10/12", "mail": 34, "form": 0, "lien": 0, "n": 34, "w": "07/12"}];
 
   const $ = (id) => document.getElementById(id);
   const totalStatus = statuses.reduce((a, b) => a + b.n, 0);
@@ -455,7 +455,7 @@
     const total = visibles.reduce((a, d) => a + d.n, 0);
     $("fenetre").textContent = choix
       ? `${total} contacts — semaine du ${choix}`
-      : "265 contacts du 03/12 au 10/12 · 28 %";
+      : "279 contacts du 03/12 au 10/12 · 29 %";
   }
   semaine.addEventListener("change", rendreRythme);
   rendreRythme();
